@@ -172,4 +172,4 @@ For each disease in the knowledge base:
 </div>
 
 ---
-*📝 Last maintained: December 20, 2026 at 21:51 UTC*
+*📝 Last maintained: December 21, 2026 at 00:36 UTC*
